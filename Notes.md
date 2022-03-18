@@ -1,6 +1,12 @@
 # Workspace to write and verify Sphinx documentation
 
 
+## Breathe documentation
+
+breathe.readthedocs.io 
+
+https://breathe.readthedocs.io/en/latest/directives.html
+
 ## Docstrings for Python Code documentation
 
 Here are some practises to produce a nice API documentation when run through Sphinx.
